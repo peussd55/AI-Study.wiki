@@ -1,8 +1,11 @@
 <html>
 <body>
 <!--StartFragment-->
+
 # AI-Study 통합 위키
+
 --
+
 ## 1. 개발 환경 구축과 운영
 ### 1.1 Windows·WSL2 GPU 학습 환경
 - WSL2 설치부터 CUDA 12.4 툴킷, Miniconda 기반 가상환경, PyTorch·Faiss GPU 패키지 설치, Torch CUDA 인식 확인까지 단계별 절차를 제시한다.
